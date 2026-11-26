@@ -1,0 +1,23 @@
+# 煦禾好物 · 数据中台配置
+paths:
+  db: data/db/shop.db
+  raw: data/raw
+  out: data/out
+
+# 单笔订单的量化假设（报表按此口径估算，可随时改）
+pricing:
+  platform_fee_rate: 0.01      # 技术服务费，多数类目 1%，以后台为准
+  after_sale_loss_rate: 0.05   # 售后损耗预留 5%
+  shipping_cost_fen: 0         # 供应商包邮则填 0
+
+# 选品门槛（用于货源库打分与高亮）
+selection:
+  price_min_fen: 1000          # 10 元
+  price_max_fen: 6000          # 60 元
+  min_supply_score: 4.5        # 供应商综合分下限
+  min_on_time_rate: 0.95       # 准时发货率下限
+  max_return_rate: 0.05        # 退货率上限
+
+# 报表
+report:
+  top_n: 30                    # 各榜单展示条数

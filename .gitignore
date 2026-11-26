@@ -1,0 +1,23 @@
+# 数据与密钥
+data/raw/*.har
+data/raw/*.csv
+data/db/*.db
+data/db/*.db-journal
+data/out/*.xlsx
+data/out/*.csv
+.env
+
+# 但保留 CSV 模板（不含真实数据）
+!data/raw/my_products_template.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 编辑器
+.vscode/
+.idea/
+data/out/*.txt
